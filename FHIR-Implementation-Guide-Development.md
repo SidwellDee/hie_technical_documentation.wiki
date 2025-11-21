@@ -24,13 +24,13 @@
 
 # 2. Setup IG Development Environment
 
-1. In your preferred location create a folder named eswatini_fhir_ig
-2. Inside eswatini_fhir_ig, create two folders named “fhir_packages” and “ig”
-3. Open CMD and run the following command to pull the latest hl7fhir/ig-publisher-base image.
+* In your preferred location create a folder named eswatini_fhir_ig
+* Inside eswatini_fhir_ig, create two folders named “fhir_packages” and “ig”
+* Open CMD and run the following command to pull the latest hl7fhir/ig-publisher-base image.
 > `docker pull hl7fhir/ig-publisher-base:latest`
-4. Run the ig-publisher-base container using the following command
+* Run the ig-publisher-base container using the following command
 > `docker run --rm -it -v “./fhir_packages:/home/publisher/.fhir” -v “.\ig:/home/publisher/ig” hl7fhir/ig-publisher-base:latest`
-5. Docker run command details
+* Docker run command details
 >> **Docker run :** _starts a new container from docker image_ <br />
 >> **–rm :** _automatically removes the container when it stops_ <br />
 >> **-it :** _run the container in interactive mode (Allows you to interact with the container)_ <br />
