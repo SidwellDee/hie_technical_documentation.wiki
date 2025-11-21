@@ -1,1 +1,0 @@
-* FHIR IG Dev Environment Setup
