@@ -1,4 +1,3 @@
-# FHIR Implementation Guide Development Environment
 
 * In your preferred location create a folder named eswatini_fhir_ig
 * Inside eswatini_fhir_ig, create two folders named “fhir_packages” and “ig”
