@@ -12,6 +12,6 @@ This platform serves as a comprehensive resource hub designed to support your le
 ## Tutorials
 
 ### FHIR Implementation Guide
-1. Creating a Patient profile
+1. [Creating a Patient profile](https://github.com/SidwellDee/hie_technical_documentation/wiki/6.-Creating-a-Patient-Profile)
 
 ## Exercises
