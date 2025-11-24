@@ -9,4 +9,9 @@ This platform serves as a comprehensive resource hub designed to support your le
 ### 3. [FHIR Implementation Guide Development Environment](https://github.com/SidwellDee/hie_technical_documentation/wiki/2.-FHIR-Implementation-Guide-Development-Environment)
 ### 4. [Create & Publish FHIR IG Project](https://github.com/SidwellDee/hie_technical_documentation/wiki/3.-Create-&-Publish-FHIR-IG-Project)
 
+## Tutorials
+
+### FHIR Implementation Guide
+1. Creating a Patient profile
+
 ## Exercises
