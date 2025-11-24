@@ -7,7 +7,7 @@ This platform serves as a comprehensive resource hub designed to support your le
 ### 1. [Installing Windows Subsystem for Linux](https://github.com/SidwellDee/hie_technical_documentation/wiki/1.-Install-WSL%E2%80%90Windows-Subsystem-for-Linux)
 ### 2. [Installing Docker Desktop with WSL2](https://github.com/SidwellDee/hie_technical_documentation/wiki/2.-Installing-Docker-Desktop-with-WSL2)
 ### 3. [FHIR Implementation Guide Development Environment](https://github.com/SidwellDee/hie_technical_documentation/wiki/3.-FHIR-Implementation-Guide-Development-Environment)
-### 4. [Create & Publish FHIR IG Project](https://github.com/SidwellDee/hie_technical_documentation/wiki/3.-Create-&-Publish-FHIR-IG-Project)
+### 4. [Create & Publish FHIR IG Project](https://github.com/SidwellDee/hie_technical_documentation/wiki/4.-Create-&-Publish-FHIR-IG-Project)
 
 ## Tutorials
 
