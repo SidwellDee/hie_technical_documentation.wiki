@@ -13,5 +13,6 @@ This platform serves as a comprehensive resource hub designed to support your le
 
 ### FHIR Implementation Guide
 1. [Creating a Patient profile](https://github.com/SidwellDee/hie_technical_documentation/wiki/6.-Creating-a-Patient-Profile)
+2. [Creating Code Systems & Value Sets](https://github.com/SidwellDee/hie_technical_documentation/wiki/7.-Creating-CodeSystems-and-ValueSets-for-Patient-Identifiers)
 
 ## Exercises
