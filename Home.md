@@ -8,6 +8,7 @@ This platform serves as a comprehensive resource hub designed to support your le
 ### 2. [Installing Docker Desktop with WSL2](https://github.com/SidwellDee/hie_technical_documentation/wiki/2.-Installing-Docker-Desktop-with-WSL2)
 ### 3. [FHIR Implementation Guide Development Environment](https://github.com/SidwellDee/hie_technical_documentation/wiki/3.-FHIR-Implementation-Guide-Development-Environment)
 ### 4. [Create & Publish FHIR IG Project](https://github.com/SidwellDee/hie_technical_documentation/wiki/4.-Create-&-Publish-FHIR-IG-Project)
+### 5. [HIE Platform Installation](https://github.com/SidwellDee/hie_technical_documentation/wiki/8.-HIE-Platform-Installation)
 
 ## Tutorials
 
